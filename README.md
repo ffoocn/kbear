@@ -10,12 +10,12 @@ Kbear 是一个桌面端资源辅助工具，用于浏览国家中小学智慧�
 
 ## 下载
 
-请到 [Releases](https://github.com/ffoocn/kbear/releases) 下载最新版。
+请到 [Releases](https://github.com/ffoocn/kbear/releases) 下载最新版。当前最新版本为 `v0.1.1`。
 
 | 平台 | 文件 | 说明 |
 | --- | --- | --- |
-| macOS Apple Silicon | `Kbear_0.1.0_aarch64.dmg` | 适用于 M 系列芯片 Mac |
-| Windows x64 | `Kbear_0.1.0_x64-setup.exe` | 适用于 64 位 Windows |
+| macOS Apple Silicon | `Kbear_0.1.1_aarch64.dmg` | 适用于 M 系列芯片 Mac |
+| Windows x64 | `Kbear_0.1.1_x64-setup.exe` | 适用于 64 位 Windows |
 
 ## 功能
 
